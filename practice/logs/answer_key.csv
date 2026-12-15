@@ -1,0 +1,13 @@
+file,verdict,failed_reqs
+run_01.log,PASS,
+run_02.log,PASS,
+run_03.log,PASS,
+run_04.log,FAIL,REQ-01
+run_05.log,FAIL,REQ-01
+run_06.log,FAIL,REQ-02
+run_07.log,FAIL,REQ-03
+run_08.log,PASS,
+run_09.log,FAIL,REQ-04
+run_10.log,FAIL,REQ-05
+run_11.log,INCONCLUSIVE,
+run_12.log,FAIL,REQ-01;REQ-02
